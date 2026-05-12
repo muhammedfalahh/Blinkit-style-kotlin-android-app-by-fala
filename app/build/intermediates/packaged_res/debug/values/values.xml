@@ -1,0 +1,452 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#E8A838</color>
+    <color name="accent_dark">#C48B1A</color>
+    <color name="accent_light">#FFF8EC</color>
+    <color name="background">#F8F7F4</color>
+    <color name="badge_bg">#E63946</color>
+    <color name="border">#E8E7E3</color>
+    <color name="border_focused">#0D7377</color>
+    <color name="bottom_nav_active">#0D7377</color>
+    <color name="bottom_nav_bg">#FFFFFF</color>
+    <color name="bottom_nav_inactive">#AEAEB2</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="cat_bakery">#A67B5B</color>
+    <color name="cat_bakery_bg">#F6F0EB</color>
+    <color name="cat_beverages">#5E9EF4</color>
+    <color name="cat_beverages_bg">#EDF4FE</color>
+    <color name="cat_dairy">#EFA14B</color>
+    <color name="cat_dairy_bg">#FFF6EC</color>
+    <color name="cat_fruits">#5DB075</color>
+    <color name="cat_fruits_bg">#EEF7F0</color>
+    <color name="cat_household">#8B72BE</color>
+    <color name="cat_household_bg">#F3EFFA</color>
+    <color name="cat_meat">#E05A5A</color>
+    <color name="cat_meat_bg">#FCEAEA</color>
+    <color name="cat_snacks">#E07C4F</color>
+    <color name="cat_snacks_bg">#FDF0EB</color>
+    <color name="cat_vegetables">#7CB342</color>
+    <color name="cat_vegetables_bg">#F1F7E8</color>
+    <color name="discount_badge">#E63946</color>
+    <color name="divider">#F0EFEC</color>
+    <color name="error">#E63946</color>
+    <color name="glass_bg">#B3FFFFFF</color>
+    <color name="glass_border">#4DFFFFFF</color>
+    <color name="glass_dark_bg">#B31C1C1E</color>
+    <color name="glass_tint">#1A0D7377</color>
+    <color name="gradient_promo_1_end">#14A3A8</color>
+    <color name="gradient_promo_1_start">#0D7377</color>
+    <color name="gradient_promo_2_end">#F5C563</color>
+    <color name="gradient_promo_2_start">#E8A838</color>
+    <color name="gradient_promo_3_end">#FF6B6B</color>
+    <color name="gradient_promo_3_start">#E63946</color>
+    <color name="gradient_promo_4_end">#9B8FD4</color>
+    <color name="gradient_promo_4_start">#5E4DB2</color>
+    <color name="info">#5E9EF4</color>
+    <color name="overlay">#66000000</color>
+    <color name="overlay_light">#33000000</color>
+    <color name="primary">#0D7377</color>
+    <color name="primary_dark">#095B5E</color>
+    <color name="primary_light">#E6F5F5</color>
+    <color name="primary_muted">#9DD5D6</color>
+    <color name="primary_variant">#14A3A8</color>
+    <color name="quantity_bg">#0D7377</color>
+    <color name="quantity_text">#FFFFFF</color>
+    <color name="ripple_color">#1A0D7377</color>
+    <color name="shimmer_base">#EAEAE8</color>
+    <color name="shimmer_highlight">#F5F5F3</color>
+    <color name="status_bar">#F8F7F4</color>
+    <color name="success">#34C759</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_elevated">#FFFFFF</color>
+    <color name="surface_variant">#F2F1ED</color>
+    <color name="text_discount">#E63946</color>
+    <color name="text_hint">#AEAEB2</color>
+    <color name="text_on_dark">#F2F2F7</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="text_price">#0D7377</color>
+    <color name="text_primary">#1C1C1E</color>
+    <color name="text_secondary">#636366</color>
+    <color name="tracking_active">#0D7377</color>
+    <color name="tracking_completed">#34C759</color>
+    <color name="tracking_map_bg">#EFF7F3</color>
+    <color name="tracking_pending">#D1D1D6</color>
+    <color name="tracking_route">#0D7377</color>
+    <color name="tracking_route_bg">#E6F5F5</color>
+    <color name="warning">#F5A623</color>
+    <dimen name="badge_size">20dp</dimen>
+    <dimen name="badge_text_size">10sp</dimen>
+    <dimen name="bottom_bar_height">72dp</dimen>
+    <dimen name="bottom_nav_height">64dp</dimen>
+    <dimen name="button_height">56dp</dimen>
+    <dimen name="button_height_sm">44dp</dimen>
+    <dimen name="button_icon_size">20dp</dimen>
+    <dimen name="card_min_height">200dp</dimen>
+    <dimen name="category_icon_size">56dp</dimen>
+    <dimen name="category_item_width">84dp</dimen>
+    <dimen name="corner_lg">20dp</dimen>
+    <dimen name="corner_md">16dp</dimen>
+    <dimen name="corner_pill">50dp</dimen>
+    <dimen name="corner_sm">12dp</dimen>
+    <dimen name="corner_xl">24dp</dimen>
+    <dimen name="corner_xs">8dp</dimen>
+    <dimen name="corner_xxl">28dp</dimen>
+    <dimen name="elevation_lg">8dp</dimen>
+    <dimen name="elevation_md">4dp</dimen>
+    <dimen name="elevation_none">0dp</dimen>
+    <dimen name="elevation_sm">2dp</dimen>
+    <dimen name="elevation_xl">16dp</dimen>
+    <dimen name="elevation_xs">1dp</dimen>
+    <dimen name="icon_lg">32dp</dimen>
+    <dimen name="icon_md">24dp</dimen>
+    <dimen name="icon_sm">16dp</dimen>
+    <dimen name="icon_success">120dp</dimen>
+    <dimen name="icon_xl">48dp</dimen>
+    <dimen name="icon_xxl">64dp</dimen>
+    <dimen name="otp_box_size">60dp</dimen>
+    <dimen name="otp_box_spacing">14dp</dimen>
+    <dimen name="past_order_thumb">44dp</dimen>
+    <dimen name="product_image_height">140dp</dimen>
+    <dimen name="profile_avatar_size">88dp</dimen>
+    <dimen name="profile_header_height">200dp</dimen>
+    <dimen name="promo_banner_height">180dp</dimen>
+    <dimen name="promo_indicator_size">8dp</dimen>
+    <dimen name="promo_indicator_spacing">6dp</dimen>
+    <dimen name="quantity_button_size">30dp</dimen>
+    <dimen name="quantity_selector_height">34dp</dimen>
+    <dimen name="search_bar_height">52dp</dimen>
+    <dimen name="spacing_lg">24dp</dimen>
+    <dimen name="spacing_md">16dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_xl">32dp</dimen>
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_xxl">48dp</dimen>
+    <dimen name="spacing_xxs">2dp</dimen>
+    <dimen name="spacing_xxxl">64dp</dimen>
+    <dimen name="text_body">14sp</dimen>
+    <dimen name="text_caption">12sp</dimen>
+    <dimen name="text_h1">28sp</dimen>
+    <dimen name="text_h2">22sp</dimen>
+    <dimen name="text_h3">18sp</dimen>
+    <dimen name="text_price">16sp</dimen>
+    <dimen name="text_price_large">22sp</dimen>
+    <dimen name="text_small">10sp</dimen>
+    <dimen name="toolbar_height">60dp</dimen>
+    <dimen name="tracking_driver_avatar">52dp</dimen>
+    <dimen name="tracking_map_height">260dp</dimen>
+    <dimen name="tracking_timeline_dot">14dp</dimen>
+    <dimen name="tracking_timeline_line_width">3dp</dimen>
+    <string name="add">ADD</string>
+    <string name="app_name">OceanX Grocery</string>
+    <string name="cart_checkout">Proceed to Checkout</string>
+    <string name="cart_delivery_fee">Delivery Fee</string>
+    <string name="cart_empty_desc">Add items from the store to get started</string>
+    <string name="cart_empty_title">Your cart is empty</string>
+    <string name="cart_free">FREE</string>
+    <string name="cart_items_count">%1$d items in cart</string>
+    <string name="cart_start_shopping">Start Shopping</string>
+    <string name="cart_subtotal">Subtotal</string>
+    <string name="cart_title">My Cart</string>
+    <string name="cart_total">Total</string>
+    <string name="cat_bakery">Bakery</string>
+    <string name="cat_beverages">Beverages</string>
+    <string name="cat_dairy">Dairy &amp; Eggs</string>
+    <string name="cat_fruits">Fruits</string>
+    <string name="cat_household">Household</string>
+    <string name="cat_meat">Meat &amp; Fish</string>
+    <string name="cat_snacks">Snacks</string>
+    <string name="cat_vegetables">Vegetables</string>
+    <string name="checkout_address_hint">Enter your full address</string>
+    <string name="checkout_address_required">Please enter a delivery address</string>
+    <string name="checkout_card">Credit / Debit Card</string>
+    <string name="checkout_cash">Cash on Delivery</string>
+    <string name="checkout_delivery_address">Delivery Address</string>
+    <string name="checkout_order_summary">Order Summary</string>
+    <string name="checkout_payment_method">Payment Method</string>
+    <string name="checkout_place_order">Place Order</string>
+    <string name="checkout_title">Checkout</string>
+    <string name="checkout_upi">UPI Payment</string>
+    <string name="home_all">All</string>
+    <string name="home_categories">Shop by Category</string>
+    <string name="home_greeting">Good morning!</string>
+    <string name="home_location">Delivering to Home</string>
+    <string name="home_no_results">No products found</string>
+    <string name="home_no_results_desc">Try searching with different keywords</string>
+    <string name="home_products">Popular Products</string>
+    <string name="home_search_hint">Search for groceries…</string>
+    <string name="login_continue">Continue</string>
+    <string name="login_country_code">+91</string>
+    <string name="login_phone_hint">Enter mobile number</string>
+    <string name="login_subtitle">Fresh produce, dairy, snacks &amp; more — delivered to your door</string>
+    <string name="login_terms">By continuing, you agree to our Terms &amp; Privacy Policy</string>
+    <string name="login_title">Get your groceries\ndelivered in minutes</string>
+    <string name="nav_cart">Cart</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_profile">Profile</string>
+    <string name="off_format">%1$d%% OFF</string>
+    <string name="otp_invalid">Invalid OTP. Please try again.</string>
+    <string name="otp_resend">Resend code in %1$ds</string>
+    <string name="otp_resend_now">Resend Code</string>
+    <string name="otp_subtitle">Enter the 4-digit code sent to</string>
+    <string name="otp_title">Verify your number</string>
+    <string name="otp_verify">Verify &amp; Proceed</string>
+    <string name="price_format">₹%.2f</string>
+    <string name="profile_about">About OceanX</string>
+    <string name="profile_address_home">Home</string>
+    <string name="profile_address_home_detail">123, Green Valley Apartments, Sector 18, Noida</string>
+    <string name="profile_address_work">Work</string>
+    <string name="profile_address_work_detail">Tower B, Floor 5, Cyber Hub, Gurugram</string>
+    <string name="profile_addresses">Saved Addresses</string>
+    <string name="profile_dark_mode">Dark Mode</string>
+    <string name="profile_edit">Edit Profile</string>
+    <string name="profile_email">arjun.sharma@email.com</string>
+    <string name="profile_help">Help &amp; Support</string>
+    <string name="profile_logout">Log Out</string>
+    <string name="profile_name">Arjun Sharma</string>
+    <string name="profile_notifications">Notifications</string>
+    <string name="profile_past_orders">Past Orders</string>
+    <string name="profile_phone">+91 98765 43210</string>
+    <string name="profile_reorder">Reorder</string>
+    <string name="profile_settings">Settings</string>
+    <string name="profile_title">Profile</string>
+    <string name="profile_version">Version 2.0</string>
+    <string name="promo_dairy">Dairy Deals</string>
+    <string name="promo_dairy_desc">Fresh dairy essentials up to 30% off</string>
+    <string name="promo_fresh">Farm Fresh</string>
+    <string name="promo_fresh_desc">Organic vegetables at best prices</string>
+    <string name="promo_shop_now">Shop Now</string>
+    <string name="promo_snacks">Snack Attack</string>
+    <string name="promo_snacks_desc">Buy 2 get 1 free on all snacks</string>
+    <string name="promo_summer">Summer Special</string>
+    <string name="promo_summer_desc">Up to 40% off on cold drinks &amp; juices</string>
+    <string name="rupee_symbol">₹</string>
+    <string name="success_back_home">Back to Home</string>
+    <string name="success_delivery_estimate">Estimated Delivery</string>
+    <string name="success_delivery_time">10–15 minutes</string>
+    <string name="success_order_id">Order ID: #%1$s</string>
+    <string name="success_subtitle">Your order has been placed successfully</string>
+    <string name="success_title">Order Placed!</string>
+    <string name="success_track_order">Track Order</string>
+    <string name="tracking_call_driver">Call</string>
+    <string name="tracking_driver">Your delivery partner</string>
+    <string name="tracking_driver_name">Rajesh Kumar</string>
+    <string name="tracking_driver_rating">4.8 ★</string>
+    <string name="tracking_eta">Estimated arrival</string>
+    <string name="tracking_eta_time">%1$d min</string>
+    <string name="tracking_order_id">Order #%1$s</string>
+    <string name="tracking_status_arriving">Arriving soon</string>
+    <string name="tracking_status_arriving_desc">Almost there! Get ready</string>
+    <string name="tracking_status_delivered">Delivered</string>
+    <string name="tracking_status_delivered_desc">Your order has been delivered</string>
+    <string name="tracking_status_on_way">On the way</string>
+    <string name="tracking_status_on_way_desc">Driver is heading to your location</string>
+    <string name="tracking_status_picked_up">Order picked up</string>
+    <string name="tracking_status_picked_up_desc">Driver has collected your order</string>
+    <string name="tracking_status_preparing">Preparing your order</string>
+    <string name="tracking_status_preparing_desc">Restaurant is preparing your items</string>
+    <string name="tracking_title">Track Order</string>
+    <style name="AddToCartButton" parent="Widget.Material3.Button.TonalButton">
+        <item name="android:layout_height">@dimen/button_height_sm</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="cornerRadius">@dimen/corner_sm</item>
+        <item name="backgroundTint">@color/primary_light</item>
+        <item name="android:textColor">@color/primary</item>
+    </style>
+    <style name="CategoryChip" parent="Widget.Material3.Chip.Filter">
+        <item name="chipCornerRadius">@dimen/corner_pill</item>
+        <item name="chipMinHeight">36dp</item>
+        <item name="android:textSize">13sp</item>
+        <item name="chipBackgroundColor">@color/surface</item>
+        <item name="chipStrokeColor">@color/border</item>
+        <item name="chipStrokeWidth">1dp</item>
+    </style>
+    <style name="GlassCard" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">@dimen/corner_xl</item>
+        <item name="cardElevation">@dimen/elevation_md</item>
+        <item name="cardBackgroundColor">@color/glass_bg</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="strokeColor">@color/glass_border</item>
+    </style>
+    <style name="PremiumButton" parent="Widget.Material3.Button">
+        <item name="android:layout_height">@dimen/button_height</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="cornerRadius">@dimen/corner_lg</item>
+        <item name="backgroundTint">@color/primary</item>
+        <item name="android:textColor">@color/text_on_primary</item>
+        <item name="android:letterSpacing">0.01</item>
+        <item name="android:elevation">@dimen/elevation_sm</item>
+    </style>
+    <style name="PremiumButton.Secondary" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:layout_height">@dimen/button_height</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="cornerRadius">@dimen/corner_lg</item>
+        <item name="strokeColor">@color/primary</item>
+        <item name="android:textColor">@color/primary</item>
+        <item name="android:letterSpacing">0.01</item>
+    </style>
+    <style name="PremiumCard" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">@dimen/corner_lg</item>
+        <item name="cardElevation">@dimen/elevation_sm</item>
+        <item name="cardBackgroundColor">@color/card_background</item>
+        <item name="contentPadding">0dp</item>
+    </style>
+    <style name="PremiumCard.Flat">
+        <item name="cardElevation">@dimen/elevation_none</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="strokeColor">@color/border</item>
+    </style>
+    <style name="PremiumTextInput" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">@dimen/corner_md</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/corner_md</item>
+        <item name="boxCornerRadiusBottomStart">@dimen/corner_md</item>
+        <item name="boxCornerRadiusBottomEnd">@dimen/corner_md</item>
+        <item name="boxStrokeColor">@color/border</item>
+        <item name="boxStrokeWidth">1dp</item>
+        <item name="hintTextColor">@color/text_hint</item>
+    </style>
+    <style name="ProductCard" parent="PremiumCard">
+        <item name="cardCornerRadius">@dimen/corner_xl</item>
+        <item name="cardElevation">@dimen/elevation_xs</item>
+    </style>
+    <style name="ProfileMenuItem">
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:paddingTop">@dimen/spacing_md</item>
+        <item name="android:paddingBottom">@dimen/spacing_md</item>
+    </style>
+    <style name="ProfileSectionTitle">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_hint</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.08</item>
+    </style>
+    <style name="PromoBannerSubtitle">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">#CCFFFFFF</item>
+    </style>
+    <style name="PromoBannerTitle">
+        <item name="android:textSize">22sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_on_primary</item>
+        <item name="android:letterSpacing">-0.02</item>
+        <item name="android:shadowColor">#40000000</item>
+        <item name="android:shadowDx">0</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">4</item>
+    </style>
+    <style name="ShapeLarge" parent="ShapeAppearance.Material3.LargeComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/corner_xxl</item>
+    </style>
+    <style name="ShapeMedium" parent="ShapeAppearance.Material3.MediumComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/corner_lg</item>
+    </style>
+    <style name="ShapeSmall" parent="ShapeAppearance.Material3.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/corner_md</item>
+    </style>
+    <style name="TextBody">
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:lineSpacingExtra">4dp</item>
+    </style>
+    <style name="TextCaption">
+        <item name="android:textSize">@dimen/text_caption</item>
+        <item name="android:textColor">@color/text_hint</item>
+    </style>
+    <style name="TextDiscount">
+        <item name="android:textSize">@dimen/text_caption</item>
+        <item name="android:textColor">@color/text_hint</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+    <style name="TextH1">
+        <item name="android:textSize">@dimen/text_h1</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:letterSpacing">-0.03</item>
+    </style>
+    <style name="TextH2">
+        <item name="android:textSize">@dimen/text_h2</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:letterSpacing">-0.02</item>
+    </style>
+    <style name="TextH3">
+        <item name="android:textSize">@dimen/text_h3</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:letterSpacing">-0.01</item>
+    </style>
+    <style name="TextPrice">
+        <item name="android:textSize">@dimen/text_price</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_price</item>
+        <item name="android:letterSpacing">-0.01</item>
+    </style>
+    <style name="TextPrice.Large">
+        <item name="android:textSize">@dimen/text_price_large</item>
+    </style>
+    <style name="Theme.GroceryApp" parent="Theme.Material3.Light.NoActionBar">
+        
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorPrimaryContainer">@color/primary_light</item>
+        <item name="colorOnPrimary">@color/text_on_primary</item>
+
+        
+        <item name="colorSecondary">@color/accent</item>
+        <item name="colorSecondaryContainer">@color/accent_light</item>
+
+        
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+
+        
+        <item name="android:statusBarColor">@color/status_bar</item>
+        <item name="android:windowLightStatusBar">true</item>
+
+        
+        <item name="android:navigationBarColor">@color/bottom_nav_bg</item>
+        <item name="android:windowLightNavigationBar">true</item>
+
+        
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="android:textColorHint">@color/text_hint</item>
+
+        
+        <item name="shapeAppearanceSmallComponent">@style/ShapeSmall</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeMedium</item>
+        <item name="shapeAppearanceLargeComponent">@style/ShapeLarge</item>
+
+        
+        <item name="colorControlHighlight">@color/ripple_color</item>
+
+        
+        <item name="android:windowAnimationStyle">@style/WindowAnimationTransition</item>
+    </style>
+    <style name="TrackingStatusTime">
+        <item name="android:textSize">@dimen/text_caption</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+    <style name="TrackingStatusTitle">
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+    <style name="WindowAnimationTransition">
+        <item name="android:windowEnterAnimation">@anim/fade_in</item>
+        <item name="android:windowExitAnimation">@anim/fade_out</item>
+    </style>
+</resources>

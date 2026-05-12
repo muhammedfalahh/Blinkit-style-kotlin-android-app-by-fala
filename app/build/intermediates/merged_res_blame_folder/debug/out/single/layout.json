@@ -1,0 +1,74 @@
+[
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-mergeDebugResources-55:\\layout\\fragment_cart.xml",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\layout\\fragment_cart.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-mergeDebugResources-55:\\layout\\item_category.xml",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\layout\\item_category.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-mergeDebugResources-55:\\layout\\item_promo_banner.xml",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\layout\\item_promo_banner.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-mergeDebugResources-55:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-mergeDebugResources-55:\\layout\\fragment_profile.xml",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\layout\\fragment_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-mergeDebugResources-55:\\layout\\fragment_home.xml",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-mergeDebugResources-55:\\layout\\fragment_checkout.xml",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\layout\\fragment_checkout.xml"
+    },
+    {
+        "merged": "com.oceanx.groceryapp-mergeDebugResources-55:/layout/item_product.xml",
+        "source": "com.oceanx.groceryapp-main-58:/layout/item_product.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-mergeDebugResources-55:\\layout\\fragment_tracking.xml",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\layout\\fragment_tracking.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-mergeDebugResources-55:\\layout\\item_product.xml",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\layout\\item_product.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-mergeDebugResources-55:\\layout\\shimmer_product_item.xml",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\layout\\shimmer_product_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-mergeDebugResources-55:\\layout\\fragment_otp.xml",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\layout\\fragment_otp.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-mergeDebugResources-55:\\layout\\fragment_success.xml",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\layout\\fragment_success.xml"
+    },
+    {
+        "merged": "com.oceanx.groceryapp-mergeDebugResources-55:/layout/item_cart.xml",
+        "source": "com.oceanx.groceryapp-main-58:/layout/item_cart.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-mergeDebugResources-55:\\layout\\shimmer_category_item.xml",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\layout\\shimmer_category_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-mergeDebugResources-55:\\layout\\fragment_login.xml",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\layout\\fragment_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-mergeDebugResources-55:\\layout\\item_past_order.xml",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\layout\\item_past_order.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-mergeDebugResources-55:\\layout\\item_cart.xml",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\layout\\item_cart.xml"
+    }
+]

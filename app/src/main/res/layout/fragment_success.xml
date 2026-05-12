@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="@dimen/spacing_xl">
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- Success Check Icon -->
+    <ImageView
+        android:id="@+id/ivSuccessCheck"
+        android:layout_width="@dimen/icon_success"
+        android:layout_height="@dimen/icon_success"
+        android:layout_marginBottom="@dimen/spacing_lg"
+        android:contentDescription="Order placed successfully"
+        android:src="@drawable/ic_success_check"
+        android:visibility="invisible" />
+
+    <TextView
+        android:id="@+id/tvTitle"
+        style="@style/TextH1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/spacing_sm"
+        android:gravity="center"
+        android:text="@string/success_title"
+        android:alpha="0" />
+
+    <TextView
+        android:id="@+id/tvSubtitle"
+        style="@style/TextBody"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/spacing_lg"
+        android:gravity="center"
+        android:text="@string/success_subtitle"
+        android:alpha="0" />
+
+    <!-- Order Info Card -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/orderInfoCard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/spacing_xl"
+        android:alpha="0"
+        app:cardCornerRadius="@dimen/corner_xl"
+        app:cardElevation="@dimen/elevation_sm"
+        app:cardBackgroundColor="@color/card_background">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/spacing_lg">
+
+            <TextView
+                android:id="@+id/tvOrderId"
+                style="@style/TextCaption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/spacing_md"
+                android:gravity="center" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginBottom="@dimen/spacing_md"
+                android:background="@color/divider" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:layout_marginBottom="@dimen/spacing_xs">
+
+                    <ImageView
+                        android:layout_width="@dimen/icon_md"
+                        android:layout_height="@dimen/icon_md"
+                        android:layout_marginEnd="@dimen/spacing_sm"
+                        android:contentDescription="Delivery time"
+                        android:src="@drawable/ic_clock"
+                        app:tint="@color/primary" />
+
+                    <TextView
+                        style="@style/TextBody"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/success_delivery_estimate" />
+                </LinearLayout>
+
+                <TextView
+                    style="@style/TextH2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/success_delivery_time"
+                    android:textColor="@color/primary" />
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginVertical="@dimen/spacing_md"
+                android:background="@color/divider" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    style="@style/TextBody"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Total Paid" />
+
+                <TextView
+                    android:id="@+id/tvTotalPaid"
+                    style="@style/TextPrice.Large"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+            </LinearLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- Track Order Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnTrackOrder"
+        style="@style/PremiumButton"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/button_height"
+        android:layout_marginBottom="@dimen/spacing_sm"
+        android:alpha="0"
+        android:text="@string/success_track_order"
+        app:icon="@drawable/ic_track_order"
+        app:iconGravity="textStart"
+        app:iconPadding="@dimen/spacing_sm" />
+
+    <!-- Back to Home Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnBackHome"
+        style="@style/PremiumButton.Secondary"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/button_height"
+        android:alpha="0"
+        android:text="@string/success_back_home" />
+
+</LinearLayout>

@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ═══════════════════ PRIMARY ═══════════════════ -->
+    <color name="primary">#5BC4C6</color>
+    <color name="primary_dark">#3DA8AA</color>
+    <color name="primary_light">#1A3D4F4F</color>
+    <color name="primary_variant">#7DD8DA</color>
+    <color name="primary_muted">#2D5C5D</color>
+
+    <!-- ═══════════════════ ACCENT ═══════════════════ -->
+    <color name="accent">#F0BE6A</color>
+    <color name="accent_light">#1AF0BE6A</color>
+    <color name="accent_dark">#D4A04E</color>
+
+    <!-- ═══════════════════ BACKGROUNDS ═══════════════════ -->
+    <color name="background">#0F0F0F</color>
+    <color name="surface">#1C1C1E</color>
+    <color name="surface_elevated">#2C2C2E</color>
+    <color name="card_background">#1C1C1E</color>
+    <color name="surface_variant">#252527</color>
+
+    <!-- ═══════════════════ TEXT ═══════════════════ -->
+    <color name="text_primary">#F2F2F7</color>
+    <color name="text_secondary">#98989D</color>
+    <color name="text_hint">#636366</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="text_price">#5BC4C6</color>
+    <color name="text_discount">#FF6B6B</color>
+    <color name="text_on_dark">#F2F2F7</color>
+
+    <!-- ═══════════════════ DIVIDERS ═══════════════════ -->
+    <color name="divider">#2C2C2E</color>
+    <color name="border">#38383A</color>
+    <color name="border_focused">#5BC4C6</color>
+
+    <!-- ═══════════════════ STATUS ═══════════════════ -->
+    <color name="success">#30D158</color>
+    <color name="error">#FF6B6B</color>
+    <color name="warning">#FFD60A</color>
+    <color name="info">#64D2FF</color>
+
+    <!-- ═══════════════════ SHIMMER ═══════════════════ -->
+    <color name="shimmer_base">#2C2C2E</color>
+    <color name="shimmer_highlight">#3A3A3C</color>
+
+    <!-- ═══════════════════ GLASSMORPHISM ═══════════════════ -->
+    <color name="glass_bg">#4D2C2C2E</color>
+    <color name="glass_border">#2638383A</color>
+    <color name="glass_tint">#1A5BC4C6</color>
+    <color name="glass_dark_bg">#662C2C2E</color>
+
+    <!-- ═══════════════════ GRADIENTS ═══════════════════ -->
+    <color name="gradient_promo_1_start">#0D7377</color>
+    <color name="gradient_promo_1_end">#14A3A8</color>
+    <color name="gradient_promo_2_start">#E8A838</color>
+    <color name="gradient_promo_2_end">#F5C563</color>
+    <color name="gradient_promo_3_start">#C62828</color>
+    <color name="gradient_promo_3_end">#E05353</color>
+    <color name="gradient_promo_4_start">#4A3B8A</color>
+    <color name="gradient_promo_4_end">#7B6DBF</color>
+
+    <!-- ═══════════════════ CATEGORY (Dark variants) ═══════════════════ -->
+    <color name="cat_fruits">#5DB075</color>
+    <color name="cat_fruits_bg">#1A5DB075</color>
+    <color name="cat_vegetables">#7CB342</color>
+    <color name="cat_vegetables_bg">#1A7CB342</color>
+    <color name="cat_dairy">#EFA14B</color>
+    <color name="cat_dairy_bg">#1AEFA14B</color>
+    <color name="cat_snacks">#E07C4F</color>
+    <color name="cat_snacks_bg">#1AE07C4F</color>
+    <color name="cat_beverages">#5E9EF4</color>
+    <color name="cat_beverages_bg">#1A5E9EF4</color>
+    <color name="cat_bakery">#A67B5B</color>
+    <color name="cat_bakery_bg">#1AA67B5B</color>
+    <color name="cat_meat">#E05A5A</color>
+    <color name="cat_meat_bg">#1AE05A5A</color>
+    <color name="cat_household">#8B72BE</color>
+    <color name="cat_household_bg">#1A8B72BE</color>
+
+    <!-- ═══════════════════ TRACKING ═══════════════════ -->
+    <color name="tracking_active">#5BC4C6</color>
+    <color name="tracking_completed">#30D158</color>
+    <color name="tracking_pending">#48484A</color>
+    <color name="tracking_route">#5BC4C6</color>
+    <color name="tracking_route_bg">#1A5BC4C6</color>
+    <color name="tracking_map_bg">#1A1A1C</color>
+
+    <!-- ═══════════════════ OVERLAY / MISC ═══════════════════ -->
+    <color name="overlay">#99000000</color>
+    <color name="overlay_light">#4D000000</color>
+    <color name="ripple_color">#1A5BC4C6</color>
+    <color name="status_bar">#0F0F0F</color>
+    <color name="quantity_bg">#5BC4C6</color>
+    <color name="quantity_text">#000000</color>
+    <color name="discount_badge">#FF6B6B</color>
+    <color name="badge_bg">#FF6B6B</color>
+
+    <!-- ═══════════════════ BOTTOM NAV ═══════════════════ -->
+    <color name="bottom_nav_active">#5BC4C6</color>
+    <color name="bottom_nav_inactive">#636366</color>
+    <color name="bottom_nav_bg">#1C1C1E</color>
+</resources>

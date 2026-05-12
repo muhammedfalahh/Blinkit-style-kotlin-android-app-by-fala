@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ═══════════ SPACING SYSTEM (8pt grid) ═══════════ -->
+    <dimen name="spacing_xxs">2dp</dimen>
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_md">16dp</dimen>
+    <dimen name="spacing_lg">24dp</dimen>
+    <dimen name="spacing_xl">32dp</dimen>
+    <dimen name="spacing_xxl">48dp</dimen>
+    <dimen name="spacing_xxxl">64dp</dimen>
+
+    <!-- ═══════════ CORNER RADIUS (Premium) ═══════════ -->
+    <dimen name="corner_xs">8dp</dimen>
+    <dimen name="corner_sm">12dp</dimen>
+    <dimen name="corner_md">16dp</dimen>
+    <dimen name="corner_lg">20dp</dimen>
+    <dimen name="corner_xl">24dp</dimen>
+    <dimen name="corner_xxl">28dp</dimen>
+    <dimen name="corner_pill">50dp</dimen>
+
+    <!-- ═══════════ ELEVATION (Soft shadows) ═══════════ -->
+    <dimen name="elevation_none">0dp</dimen>
+    <dimen name="elevation_xs">1dp</dimen>
+    <dimen name="elevation_sm">2dp</dimen>
+    <dimen name="elevation_md">4dp</dimen>
+    <dimen name="elevation_lg">8dp</dimen>
+    <dimen name="elevation_xl">16dp</dimen>
+
+    <!-- ═══════════ ICON SIZES ═══════════ -->
+    <dimen name="icon_sm">16dp</dimen>
+    <dimen name="icon_md">24dp</dimen>
+    <dimen name="icon_lg">32dp</dimen>
+    <dimen name="icon_xl">48dp</dimen>
+    <dimen name="icon_xxl">64dp</dimen>
+    <dimen name="icon_success">120dp</dimen>
+
+    <!-- ═══════════ BUTTON ═══════════ -->
+    <dimen name="button_height">56dp</dimen>
+    <dimen name="button_height_sm">44dp</dimen>
+    <dimen name="button_icon_size">20dp</dimen>
+
+    <!-- ═══════════ CARD ═══════════ -->
+    <dimen name="card_min_height">200dp</dimen>
+    <dimen name="product_image_height">140dp</dimen>
+
+    <!-- ═══════════ SEARCH BAR ═══════════ -->
+    <dimen name="search_bar_height">52dp</dimen>
+
+    <!-- ═══════════ CATEGORY ═══════════ -->
+    <dimen name="category_icon_size">56dp</dimen>
+    <dimen name="category_item_width">84dp</dimen>
+
+    <!-- ═══════════ OTP ═══════════ -->
+    <dimen name="otp_box_size">60dp</dimen>
+    <dimen name="otp_box_spacing">14dp</dimen>
+
+    <!-- ═══════════ TOOLBAR ═══════════ -->
+    <dimen name="toolbar_height">60dp</dimen>
+
+    <!-- ═══════════ CART BADGE ═══════════ -->
+    <dimen name="badge_size">20dp</dimen>
+    <dimen name="badge_text_size">10sp</dimen>
+
+    <!-- ═══════════ QUANTITY SELECTOR ═══════════ -->
+    <dimen name="quantity_button_size">30dp</dimen>
+    <dimen name="quantity_selector_height">34dp</dimen>
+
+    <!-- ═══════════ PROMOTIONAL CAROUSEL ═══════════ -->
+    <dimen name="promo_banner_height">180dp</dimen>
+    <dimen name="promo_indicator_size">8dp</dimen>
+    <dimen name="promo_indicator_spacing">6dp</dimen>
+
+    <!-- ═══════════ TRACKING ═══════════ -->
+    <dimen name="tracking_map_height">260dp</dimen>
+    <dimen name="tracking_timeline_dot">14dp</dimen>
+    <dimen name="tracking_timeline_line_width">3dp</dimen>
+    <dimen name="tracking_driver_avatar">52dp</dimen>
+
+    <!-- ═══════════ PROFILE ═══════════ -->
+    <dimen name="profile_avatar_size">88dp</dimen>
+    <dimen name="profile_header_height">200dp</dimen>
+    <dimen name="past_order_thumb">44dp</dimen>
+
+    <!-- ═══════════ BOTTOM NAV ═══════════ -->
+    <dimen name="bottom_nav_height">64dp</dimen>
+    <dimen name="bottom_bar_height">72dp</dimen>
+
+    <!-- ═══════════ TYPOGRAPHY ═══════════ -->
+    <dimen name="text_h1">28sp</dimen>
+    <dimen name="text_h2">22sp</dimen>
+    <dimen name="text_h3">18sp</dimen>
+    <dimen name="text_body">14sp</dimen>
+    <dimen name="text_caption">12sp</dimen>
+    <dimen name="text_small">10sp</dimen>
+    <dimen name="text_price_large">22sp</dimen>
+    <dimen name="text_price">16sp</dimen>
+</resources>

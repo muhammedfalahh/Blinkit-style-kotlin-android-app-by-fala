@@ -1,0 +1,306 @@
+[
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\drawable_bg_promo_gradient_2.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\drawable\\bg_promo_gradient_2.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\layout_fragment_profile.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\layout\\fragment_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\drawable_ic_delivery.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\drawable\\ic_delivery.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\anim_fade_in.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\anim\\fade_in.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\drawable_ic_cat_dairy.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\drawable\\ic_cat_dairy.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\menu_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\menu\\bottom_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\drawable_ic_cat_snacks.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\drawable\\ic_cat_snacks.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\drawable_ic_remove.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\drawable\\ic_remove.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\anim_slide_out_right.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\anim\\slide_out_right.xml"
+    },
+    {
+        "merged": "com.oceanx.groceryapp-merged_res-56:/layout_item_product.xml.flat",
+        "source": "com.oceanx.groceryapp-main-58:/layout/item_product.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\layout_fragment_otp.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\layout\\fragment_otp.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\layout_item_product.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\layout\\item_product.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\anim_slide_in_right.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\anim\\slide_in_right.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\drawable_ic_profile.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\drawable\\ic_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\drawable_ic_info.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\drawable\\ic_info.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\drawable_bg_login_gradient.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\drawable\\bg_login_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\drawable_ic_person.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\drawable\\ic_person.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\layout_item_category.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\layout\\item_category.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\drawable_bg_button_primary.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\drawable\\bg_button_primary.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\drawable_ic_add.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\drawable\\ic_add.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\layout_item_promo_banner.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\layout\\item_promo_banner.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\drawable_bg_promo_gradient_3.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\drawable\\bg_promo_gradient_3.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\drawable_ic_payment.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\drawable\\ic_payment.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\drawable_ic_success_check.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\drawable\\ic_success_check.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\layout_shimmer_product_item.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\layout\\shimmer_product_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\drawable_ic_cat_beverages.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\drawable\\ic_cat_beverages.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\drawable_bg_otp_field.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\drawable\\bg_otp_field.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\anim_fade_out.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\anim\\fade_out.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\drawable_ic_cat_meat.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\drawable\\ic_cat_meat.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\layout_item_cart.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\layout\\item_cart.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\navigation_nav_graph.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\navigation\\nav_graph.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\layout_fragment_checkout.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\layout\\fragment_checkout.xml"
+    },
+    {
+        "merged": "com.oceanx.groceryapp-merged_res-56:/layout_item_cart.xml.flat",
+        "source": "com.oceanx.groceryapp-main-58:/layout/item_cart.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\drawable_bg_quantity_selector.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\drawable\\bg_quantity_selector.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\drawable_ic_delete.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\drawable\\ic_delete.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\layout_fragment_home.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\drawable_bg_shimmer_rect.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\drawable\\bg_shimmer_rect.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\drawable_ic_cart.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\drawable\\ic_cart.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\drawable_bg_discount_badge.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\drawable\\bg_discount_badge.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\drawable_ic_cat_bakery.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\drawable\\ic_cat_bakery.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\anim_slide_in_left.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\anim\\slide_in_left.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\drawable_bg_glass_card.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\drawable\\bg_glass_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\drawable_ic_cat_vegetables.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\drawable\\ic_cat_vegetables.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\drawable_bg_promo_gradient_4.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\drawable\\bg_promo_gradient_4.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\drawable_ic_cat_fruits.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\drawable\\ic_cat_fruits.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\drawable_ic_clock.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\drawable\\ic_clock.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\layout_fragment_cart.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\layout\\fragment_cart.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\anim_slide_out_left.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\anim\\slide_out_left.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\drawable_bg_glass_search.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\drawable\\bg_glass_search.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\drawable_ic_store.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\drawable\\ic_store.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\drawable_bg_search_bar.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\drawable\\bg_search_bar.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\layout_fragment_success.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\layout\\fragment_success.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\layout_fragment_tracking.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\layout\\fragment_tracking.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\drawable_ic_phone.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\drawable\\ic_phone.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\drawable_ic_info_circle.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\drawable\\ic_info_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\layout_item_past_order.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\layout\\item_past_order.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\drawable_bg_badge.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\drawable\\bg_badge.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\drawable_ic_verified.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\drawable\\ic_verified.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\drawable_ic_back.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\drawable\\ic_back.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\drawable_ic_home.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\drawable\\ic_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\drawable_ic_location.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\drawable\\ic_location.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\layout_fragment_login.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\layout\\fragment_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\drawable_bg_promo_gradient_1.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\drawable\\bg_promo_gradient_1.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\drawable_bg_profile_header.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\drawable\\bg_profile_header.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\drawable_bg_category_chip.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\drawable\\bg_category_chip.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\anim_layout_animation_fall_down.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\anim\\layout_animation_fall_down.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\drawable_bg_payment_option.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\drawable\\bg_payment_option.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\drawable_bg_category_icon.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\drawable\\bg_category_icon.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\drawable_ic_share.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\drawable\\ic_share.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\layout_shimmer_category_item.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\layout\\shimmer_category_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\drawable_ic_cat_household.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\drawable\\ic_cat_household.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\drawable_ic_track_order.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\drawable\\ic_track_order.xml"
+    },
+    {
+        "merged": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-merged_res-56:\\drawable_ic_search.xml.flat",
+        "source": "C:\\Users\\falah\\.gradle\\daemon\\8.5\\com.oceanx.groceryapp-main-58:\\drawable\\ic_search.xml"
+    }
+]
